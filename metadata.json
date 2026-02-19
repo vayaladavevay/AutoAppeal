@@ -1,0 +1,7 @@
+{
+  "name": "AutoAppeal - High-Success Multi-Agent Arbitration",
+  "description": "Clinical advocacy engine using Adversarial Reflection and Triple-Agent Synthesis to overturn insurance denials with MD-level expert precision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
